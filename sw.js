@@ -1,6 +1,6 @@
 // Fault Finder offline cache. Bump VERSION whenever index.html changes so
 // phones pick up the new copy next time they have signal.
-const VERSION = 'ff-v1';
+const VERSION = 'ff-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
